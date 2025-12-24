@@ -1,0 +1,50 @@
+# File Finder (No Windows Indexer) — How to Use
+
+## 1) Prerequisites
+1. Install Python 3 (3.9+ recommended).
+2. Verify Python works:
+   - Open **Command Prompt**
+   - Run:
+     - `python --version`
+
+## 2) Save the script
+1. Create a folder anywhere (example): `C:\Tools\FileFinder\`
+2. Save the script as:
+   - `file_finder.py`
+
+## 3) Run it
+1. Open **Command Prompt**
+2. Go to the folder where the script is saved:
+   - `cd C:\Tools\FileFinder`
+3. Run:
+   - `python file_finder.py`
+
+## 4) Search for a file
+1. **Drive**: pick a drive from the dropdown (example: `D:\`)
+2. **Filename / pattern**: type what you want to find:
+   - Exact file name: `MyDocument.pdf`
+   - Wildcards:
+     - `*.png` (all PNGs)
+     - `BeDamned*.uasset` (starts with BeDamned)
+     - `*_Icon.*` (matches any extension)
+3. **Mode**:
+   - **Exact**: matches the full filename only (case-insensitive)
+   - **Contains**: matches if your text appears anywhere in the filename (case-insensitive)
+4. **Limit**: maximum results to return (default 500). Increase if needed.
+5. Click **Search**
+
+## 5) Use the results
+1. Click a match in the list.
+2. Choose an action:
+   - **Open folder**: opens the containing folder in Explorer
+   - **Show in Explorer**: opens Explorer and highlights the file
+   - **Copy directory**: copies the containing folder path to clipboard
+   - **Copy full path**: copies the full file path to clipboard
+
+## 6) Cancel a scan
+- Click **Cancel** to stop scanning early.
+
+## Notes / Tips
+- Searching large drives can take time (this walks the filesystem directly).
+- If you know the extension, use wildcards for faster narrowing (e.g., `*.mp4`, `*.uasset`).
+- If you hit the result limit, refine the filename/pattern or increase the **Limit** value.
